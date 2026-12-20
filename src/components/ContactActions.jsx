@@ -1,8 +1,10 @@
 import CopyEmailButton from './CopyEmailButton.jsx';
+import DownloadContactButton from './DownloadContactButton.jsx';
 import Toast from './Toast.jsx';
 import { useToast } from '../hooks/useToast.js';
 
-export default function ContactActions({ email }) {
+export default function ContactActions({ profile }) {
+  const { email } = profile;
   const { message, showToast } = useToast();
 
   return (
@@ -16,8 +18,11 @@ export default function ContactActions({ email }) {
       >
         {email}
       </a>
-      <div className="mt-3">
-        <CopyEmailButton email={email} onNotify={showToast} />
+      <div className="mt-3 flex gap-2">
+        <div className="min-w-0 flex-1">
+          <CopyEmailButton email={email} onNotify={showToast} />
+        </div>
+        <DownloadContactButton profile={profile} onNotify={showToast} />
       </div>
       <Toast message={message} />
     </section>
