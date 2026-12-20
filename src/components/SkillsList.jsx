@@ -5,7 +5,7 @@ export default function SkillsList({ skills }) {
     <section aria-labelledby="skills-heading" className="mt-6">
       <h2
         id="skills-heading"
-        className="text-xs font-semibold uppercase tracking-[0.14em] text-slate-500"
+        className="text-xs font-semibold uppercase tracking-[0.14em] text-slate-500 dark:text-slate-400"
       >
         Technical skills
       </h2>

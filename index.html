@@ -10,6 +10,19 @@
     <title>Profile Card | AveFold Assignment</title>
   </head>
   <body>
+    <script>
+      // Apply the saved/system theme before React mounts to avoid a flash.
+      try {
+        const saved = localStorage.getItem('avefold-profile-theme');
+        const dark = saved
+          ? saved === 'dark'
+          : matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.classList.toggle('dark', dark);
+        document.documentElement.style.colorScheme = dark ? 'dark' : 'light';
+      } catch {
+        /* Storage or matchMedia unavailable — React will apply the default. */
+      }
+    </script>
     <div id="root"></div>
     <script type="module" src="/src/main.jsx"></script>
   </body>
