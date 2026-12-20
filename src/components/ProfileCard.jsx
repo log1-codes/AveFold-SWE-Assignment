@@ -1,9 +1,10 @@
 import Avatar from './Avatar.jsx';
 import SkillsList from './SkillsList.jsx';
+import ContactActions from './ContactActions.jsx';
 import { PinIcon } from './Icons.jsx';
 
 export default function ProfileCard({ profile }) {
-  const { name, initials, role, location, bio, skills } = profile;
+  const { name, initials, role, location, bio, skills, email } = profile;
 
   return (
     <article className="w-full overflow-hidden rounded-3xl border border-slate-200 bg-white shadow-2xl shadow-slate-900/10 transition-colors duration-300 dark:border-slate-800 dark:bg-slate-900 dark:shadow-black/40">
@@ -31,6 +32,7 @@ export default function ProfileCard({ profile }) {
         </p>
 
         <SkillsList skills={skills} />
+        <ContactActions email={email} />
       </div>
     </article>
   );
