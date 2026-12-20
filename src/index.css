@@ -1,0 +1,8 @@
+@import 'tailwindcss';
+
+/* Opt into class-based dark mode (v4 defaults to prefers-color-scheme). */
+@custom-variant dark (&:where(.dark, .dark *));
+
+html {
+  font-family: ui-sans-serif, system-ui, -apple-system, 'Segoe UI', sans-serif;
+}
