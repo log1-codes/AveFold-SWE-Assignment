@@ -2,6 +2,7 @@
 
 A responsive personal profile card built for the AveFold Software Engineer practical assignment.
 Built with **React 19**, **Vite 8** and **Tailwind CSS 4**, split into small reusable components.
+The visual style is warm monochrome (stone/white/black) with subtle golden-hour amber and orange accents.
 
 ## Requirements covered
 
@@ -68,7 +69,7 @@ Using Chrome through a headless browser session:
 - Name, role and exactly three skills render on the page.
 - Theme toggle switches the `dark` class, updates `aria-pressed`, persists across a reload,
   and applies the saved theme before React mounts (no flash).
-- "Copy email" writes `alex.morgan@example.com` to the clipboard and shows a toast
+- "Copy email" writes `singhanurag1309@gmail.com` to the clipboard and shows a toast
   (including the fallback path for non-secure contexts).
 - The vCard button downloads a valid `BEGIN:VCARD` file.
 - At 375×812 there is no horizontal overflow.
@@ -84,5 +85,7 @@ The work was committed in stages so each feature is reviewable on its own:
 4. `feat:` copy-email action with toast
 5. `feat:` vCard download and responsive/reduced-motion polish
 6. `docs:` README and final accessibility details
+7. `feat:` update profile with personal details
+8. `style:` replace cool gradients with warm golden-hour palette
 
 No remote is configured — add an `origin` and push when ready.

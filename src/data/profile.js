@@ -10,8 +10,8 @@ export const profile = {
   bio: 'I build accessible, performant web products and care about the small details that make an interface feel effortless.',
   email: 'singhanurag1309@gmail.com',
   skills: [
-    { name: 'React', color: 'sky' },
+    { name: 'React', color: 'gold' },
     { name: 'JavaScript', color: 'amber' },
-    { name: 'Tailwind CSS', color: 'cyan' },
+    { name: 'Tailwind CSS', color: 'orange' },
   ],
 };

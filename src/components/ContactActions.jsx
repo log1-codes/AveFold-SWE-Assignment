@@ -8,13 +8,13 @@ export default function ContactActions({ profile }) {
   const { message, showToast } = useToast();
 
   return (
-    <section className="mt-6 border-t border-slate-200 pt-5 dark:border-slate-800">
-      <p className="text-xs font-semibold uppercase tracking-[0.14em] text-slate-500 dark:text-slate-400">
+    <section className="mt-6 border-t border-stone-200 pt-5 dark:border-stone-800">
+      <p className="text-xs font-semibold uppercase tracking-[0.14em] text-stone-500 dark:text-stone-400">
         Get in touch
       </p>
       <a
         href={`mailto:${email}`}
-        className="mt-1.5 block truncate text-sm text-slate-700 underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-indigo-500 dark:text-slate-200"
+        className="mt-1.5 block truncate text-sm text-stone-700 underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-amber-500 dark:text-stone-200"
       >
         {email}
       </a>
