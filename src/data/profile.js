@@ -3,12 +3,12 @@
  * Swap these values to personalise the profile without touching components.
  */
 export const profile = {
-  name: 'Alex Morgan',
-  initials: 'AM',
+  name: 'Anurag Kumar',
+  initials: 'AK',
   role: 'Software Engineer',
   location: 'Bengaluru, India',
   bio: 'I build accessible, performant web products and care about the small details that make an interface feel effortless.',
-  email: 'alex.morgan@example.com',
+  email: 'singhanurag1309@gmail.com',
   skills: [
     { name: 'React', color: 'sky' },
     { name: 'JavaScript', color: 'amber' },
